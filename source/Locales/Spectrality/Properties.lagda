@@ -2,7 +2,7 @@ Ayberk Tosun, 13 September 2023
 
 \begin{code}[hide]
 
-{-# OPTIONS --safe --without-K --lossy-unification #-}
+{-# OPTIONS --safe --lossy-unification #-}
 
 open import MLTT.Spartan
 open import Slice.Family

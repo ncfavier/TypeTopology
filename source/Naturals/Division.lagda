@@ -6,7 +6,7 @@ proofs of properties of division are also provided.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import MLTT.Spartan renaming (_+_ to _∔_)
 

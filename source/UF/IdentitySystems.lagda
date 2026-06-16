@@ -4,7 +4,7 @@ Based on Egbert Rijke's "Introduction to Homotopy Type Theory".
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module UF.IdentitySystems where
 

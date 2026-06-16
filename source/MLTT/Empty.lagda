@@ -2,7 +2,7 @@ Empty type.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module MLTT.Empty where
 

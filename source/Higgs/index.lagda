@@ -8,7 +8,7 @@ https://mathstodon.xyz/deck/@MartinEscardo/111291658836418672
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module Higgs.index where
 

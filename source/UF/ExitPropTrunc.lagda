@@ -14,7 +14,7 @@ Based on [1] and [2].
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module UF.ExitPropTrunc where
 

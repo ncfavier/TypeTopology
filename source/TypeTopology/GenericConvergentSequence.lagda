@@ -10,7 +10,7 @@ lemmas. More additions after that date.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module TypeTopology.GenericConvergentSequence where
 

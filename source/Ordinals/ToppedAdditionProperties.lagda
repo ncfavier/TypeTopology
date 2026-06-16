@@ -2,7 +2,7 @@ Martin Escardo 4th May 2022.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K --lossy-unification #-}
+{-# OPTIONS --safe --lossy-unification #-}
 
 open import UF.Univalence
 

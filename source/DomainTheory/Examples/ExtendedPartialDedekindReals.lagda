@@ -4,7 +4,7 @@ The extended partial Dedekind reals as a pointed dcpo.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import MLTT.Spartan
 

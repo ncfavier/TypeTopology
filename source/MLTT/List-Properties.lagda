@@ -4,7 +4,7 @@ In this module, we collect properties of lists.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K --no-exact-split #-}
+{-# OPTIONS --safe --no-exact-split #-}
 
 module MLTT.List-Properties where
 

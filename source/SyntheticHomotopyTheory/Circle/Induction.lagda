@@ -11,7 +11,7 @@ development below offers an alternative proof for 𝕊¹.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import MLTT.Spartan
 open import UF.Base

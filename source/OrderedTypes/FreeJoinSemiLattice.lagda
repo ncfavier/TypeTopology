@@ -8,7 +8,7 @@ subsets of X.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import UF.PropTrunc
 

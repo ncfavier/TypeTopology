@@ -6,7 +6,7 @@ This used to be part of DomainTheory.Basics.Dcpo.lagda.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import MLTT.Spartan
 open import UF.FunExt

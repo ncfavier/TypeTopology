@@ -38,7 +38,7 @@ pruning in the file Games.alpha-beta).
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import MonadOnTypes.Definition
 open import MLTT.Spartan hiding (J)

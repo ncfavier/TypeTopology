@@ -6,7 +6,7 @@ are eventually moved to the main (old or new) folders.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module gist.index where
 

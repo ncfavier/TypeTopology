@@ -16,7 +16,7 @@ point, rather than all points *different* from this point.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import MLTT.Spartan
 open import MLTT.Two-Properties

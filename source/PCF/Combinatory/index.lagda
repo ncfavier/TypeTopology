@@ -2,7 +2,7 @@ Tom de Jong
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module PCF.Combinatory.index where
 

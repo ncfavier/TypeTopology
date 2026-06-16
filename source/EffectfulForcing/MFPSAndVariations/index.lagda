@@ -9,7 +9,7 @@ them in alphabetical order.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module EffectfulForcing.MFPSAndVariations.index where
 

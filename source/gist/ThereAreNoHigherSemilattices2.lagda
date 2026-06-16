@@ -5,7 +5,7 @@ Semilattices-streamlined on 17th April 2026.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module gist.ThereAreNoHigherSemilattices2 where
 

@@ -7,7 +7,7 @@ dates-updated: [2024-03-16]
 
 \begin{code}[hide]
 
-{-# OPTIONS --safe --without-K --lossy-unification #-}
+{-# OPTIONS --safe --lossy-unification #-}
 
 open import MLTT.Spartan
 open import Slice.Family

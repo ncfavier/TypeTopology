@@ -11,7 +11,7 @@ principle that every subsingleton type is inhabited or empty.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module UF.ClassicalLogic where
 

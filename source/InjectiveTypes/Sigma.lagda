@@ -23,7 +23,7 @@ We have rewritten [1] as [2] to exploit this.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import UF.FunExt
 

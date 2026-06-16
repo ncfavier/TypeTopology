@@ -11,7 +11,7 @@ Rotating path sequences.
 
 \begin{code}
 
-{-# OPTIONS --without-K --safe #-}
+{-# OPTIONS --safe #-}
 
 open import MLTT.Spartan
 open import UF.Base

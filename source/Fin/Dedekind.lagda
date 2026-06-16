@@ -2,7 +2,7 @@ Martin Escardo, 3rd September 2023.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module Fin.Dedekind where
 

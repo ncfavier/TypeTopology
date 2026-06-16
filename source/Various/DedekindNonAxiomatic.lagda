@@ -6,7 +6,7 @@ Andrew Sneap's development of rational numbers.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import UF.FunExt
 open import UF.PropTrunc

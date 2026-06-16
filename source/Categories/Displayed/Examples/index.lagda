@@ -4,7 +4,7 @@ Examples of Displayed Categories
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module Categories.Displayed.Examples.index where
 

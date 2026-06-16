@@ -11,7 +11,7 @@ This file has been moved to the following location:
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module Ordinals.Indecomposable where
 

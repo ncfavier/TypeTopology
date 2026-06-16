@@ -73,7 +73,7 @@ topologically compact, when one reasons constructively.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module TypeTopology.CompactTypes where
 

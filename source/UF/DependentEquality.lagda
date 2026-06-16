@@ -2,7 +2,7 @@ Martin Escardo, 31st October 2025.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module UF.DependentEquality where
 

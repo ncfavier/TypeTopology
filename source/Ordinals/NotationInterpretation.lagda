@@ -2,7 +2,7 @@ Martin Escardo, 2012, 2018, 2022, 2026.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module Ordinals.NotationInterpretation where
 

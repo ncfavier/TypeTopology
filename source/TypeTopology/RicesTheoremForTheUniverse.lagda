@@ -62,7 +62,7 @@ that module (or in fact any axiom other than extensionality).
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import UF.FunExt
 

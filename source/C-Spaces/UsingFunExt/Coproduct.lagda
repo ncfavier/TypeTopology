@@ -2,7 +2,7 @@ Chuangjie Xu 2013 (ported to TypeTopology in 2025)
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import MLTT.Spartan renaming (_+_ to _⊎_)
 open import UF.FunExt using (naive-funext)

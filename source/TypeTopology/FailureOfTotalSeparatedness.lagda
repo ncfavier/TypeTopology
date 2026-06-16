@@ -33,7 +33,7 @@ closed terms, and which is a theorem rather than a metatheorem.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import UF.FunExt
 

@@ -9,7 +9,7 @@ Added 22 June 2024: 𝟚 ≃ Ω 𝓤 if and only if excluded middle (EM) holds i
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module NotionsOfDecidability.DecidableClassifier where
 

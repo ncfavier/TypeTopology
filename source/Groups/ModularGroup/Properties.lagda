@@ -12,7 +12,7 @@ decidability.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module Groups.ModularGroup.Properties where
 

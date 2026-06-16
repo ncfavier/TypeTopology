@@ -4,7 +4,7 @@ The main result needed in this module is the extension lemma.
 
 \begin{code}[hide]
 
-{-# OPTIONS --safe --without-K --lossy-unification #-}
+{-# OPTIONS --safe --lossy-unification #-}
 
 open import MLTT.Spartan hiding (𝟚)
 open import Slice.Family

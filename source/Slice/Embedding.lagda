@@ -2,7 +2,7 @@ Martin Escardo 6th December 2018.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import MLTT.Spartan
 open import UF.Univalence

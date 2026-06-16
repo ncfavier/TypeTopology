@@ -9,7 +9,7 @@ formula `Principle[UC]` is realized in the C-space model.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import MLTT.Spartan
 open import UF.FunExt using (DN-funext)

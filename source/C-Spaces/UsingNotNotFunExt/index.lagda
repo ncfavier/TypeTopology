@@ -15,7 +15,7 @@ functions in C-spaces can still normalize to numerals as closed Agda terms.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module C-Spaces.UsingNotNotFunExt.index where
 

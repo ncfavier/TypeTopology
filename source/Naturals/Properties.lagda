@@ -2,7 +2,7 @@ Natural numbers properties
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module Naturals.Properties where
 

@@ -10,7 +10,7 @@ library to TypeTopology.
 
 \begin{code}
 
-{-# OPTIONS --without-K --safe #-}
+{-# OPTIONS --safe #-}
 
 module PathSequences.Type where
 

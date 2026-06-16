@@ -4,7 +4,7 @@ Several additions by Tom de Jong in May and June 2024 and July 2025.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K --lossy-unification #-}
+{-# OPTIONS --safe --lossy-unification #-}
 
 open import UF.Univalence
 

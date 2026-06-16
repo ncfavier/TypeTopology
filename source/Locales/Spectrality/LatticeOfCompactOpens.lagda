@@ -8,7 +8,7 @@ dates-updated:  [2024-04-30]
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K --lossy-unification #-}
+{-# OPTIONS --safe --lossy-unification #-}
 
 open import MLTT.Spartan
 open import UF.FunExt

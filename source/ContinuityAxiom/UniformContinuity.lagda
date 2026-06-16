@@ -13,7 +13,7 @@ first m positions.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module ContinuityAxiom.UniformContinuity where
 

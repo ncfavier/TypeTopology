@@ -8,7 +8,7 @@ link).
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module ReflexiveGraphs.Lenses where
 

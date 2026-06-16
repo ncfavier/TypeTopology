@@ -7,7 +7,7 @@ possibility of a zero-denominator.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import MLTT.Spartan renaming (_+_ to _∔_)
 

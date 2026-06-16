@@ -11,7 +11,7 @@ is ω-complete/directed complete, then Bishop's LPO holds.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import MLTT.Spartan
 

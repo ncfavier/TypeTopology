@@ -13,7 +13,7 @@ ExamplesCounterExamplesArticle.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module InjectiveTypes.index where
 

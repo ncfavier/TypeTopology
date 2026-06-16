@@ -4,7 +4,7 @@ Moved from the file TotallySeparated 22 August 2024.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module Apartness.Morphisms where
 

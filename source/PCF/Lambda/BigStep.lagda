@@ -4,7 +4,7 @@ We define big step semantics of PCF.Lambda.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import UF.PropTrunc
 

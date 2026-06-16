@@ -15,7 +15,7 @@ and respects multiplication, making it a group automorphism.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module Groups.ModularGroup.Twist where
 

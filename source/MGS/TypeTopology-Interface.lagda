@@ -5,7 +5,7 @@ TypeTopology. This will grow as the need arises.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module MGS.TypeTopology-Interface where
 

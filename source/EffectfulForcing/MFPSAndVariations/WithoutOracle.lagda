@@ -9,7 +9,7 @@ the ``oracle'' α.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module EffectfulForcing.MFPSAndVariations.WithoutOracle where
 

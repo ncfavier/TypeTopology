@@ -16,7 +16,7 @@ This the implementation of a proof sketch communicated to me by Martín Escardó
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K --lossy-unification #-}
+{-# OPTIONS --safe --lossy-unification #-}
 
 open import MLTT.Spartan
 open import UF.FunExt

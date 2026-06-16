@@ -14,7 +14,7 @@ Notice that the condition on α can be expressed as "is-prop (fiber α ₁)".
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module CoNaturals.Equivalence where
 

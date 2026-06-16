@@ -2,7 +2,7 @@ Ayberk Tosun, 11 September 2023
 
 \begin{code}[hide]
 
-{-# OPTIONS --safe --without-K --lossy-unification #-}
+{-# OPTIONS --safe --lossy-unification #-}
 
 open import UF.FunExt
 open import UF.PropTrunc

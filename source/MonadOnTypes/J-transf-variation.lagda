@@ -6,7 +6,7 @@ algebra structure on R, we define a new monad JT X := (X → R) → T X.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import MLTT.Spartan hiding (J)
 

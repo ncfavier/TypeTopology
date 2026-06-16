@@ -4,7 +4,7 @@ The Cantor type of infinite binary sequences.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import Apartness.Definition
 open import MLTT.Spartan

@@ -4,7 +4,7 @@ Brouwer ordinal codes.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module Ordinals.BrouwerCodes where
 

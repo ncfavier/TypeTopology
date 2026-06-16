@@ -6,7 +6,7 @@ to the statement that Aut Ω has exactly 1 or 2 elements
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import MLTT.Spartan
 open import UF.DiscreteAndSeparated

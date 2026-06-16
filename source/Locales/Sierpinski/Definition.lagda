@@ -12,7 +12,7 @@ In the future, other constructions of the Sierpiński locale might be added here
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K --lossy-unification #-}
+{-# OPTIONS --safe --lossy-unification #-}
 
 open import UF.FunExt
 open import MLTT.Spartan hiding (𝟚)

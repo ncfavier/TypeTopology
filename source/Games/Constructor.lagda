@@ -4,7 +4,7 @@ This module has functions to build games.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import MLTT.Spartan hiding (J)
 

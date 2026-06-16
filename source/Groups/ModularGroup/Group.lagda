@@ -11,7 +11,7 @@ as a group, and we establish:
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module Groups.ModularGroup.Group where
 

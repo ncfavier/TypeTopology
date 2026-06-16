@@ -11,7 +11,7 @@ their defining frames, however, we give a different name to this notion.
 
 \begin{code}[hide]
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import MLTT.Spartan hiding (𝟚; ₀; ₁)
 open import UF.FunExt

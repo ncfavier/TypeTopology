@@ -2,7 +2,7 @@ Martin Escardo, November 2023.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module CoNaturals.Type2Properties where
 

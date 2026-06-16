@@ -123,7 +123,7 @@ on 5th September 2024 (Firefox, Chrome, Chromium, Safari).
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module MLTT.Universes where
 
@@ -132,7 +132,7 @@ open import Agda.Primitive public
   renaming (lzero to 𝓤₀
           ; lsuc to _⁺
           ; Level to Universe
-          ; Setω to 𝓤ω
+          ; Typeω to 𝓤ω
           )
 
 variable
@@ -144,13 +144,13 @@ variable
 
 \end{code}
 
-The following should be the only use of the Agda keyword `Set` in this
+The following should be the only use of the Agda keyword `Type` in this
 development:
 
 \begin{code}
 
-_̇ : (𝓤 : Universe) → Set (𝓤 ⁺)
-𝓤 ̇ = Set 𝓤
+_̇ : (𝓤 : Universe) → Type (𝓤 ⁺)
+𝓤 ̇ = Type 𝓤
 
 𝓤₁ = 𝓤₀ ⁺
 𝓤₂ = 𝓤₁ ⁺

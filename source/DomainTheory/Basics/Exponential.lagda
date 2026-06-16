@@ -9,7 +9,7 @@ useful when proving that exponentials of sup-complete dcpos are algebraic.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import MLTT.Spartan hiding (J)
 open import UF.FunExt

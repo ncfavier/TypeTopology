@@ -140,7 +140,7 @@ Click at the imported module names below to navigate to them:
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module index where
 

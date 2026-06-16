@@ -4,7 +4,7 @@ In this file I define negation of real numbers.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K --lossy-unification #-}
+{-# OPTIONS --safe --lossy-unification #-}
 
 open import MLTT.Spartan renaming (_+_ to _∔_)
 

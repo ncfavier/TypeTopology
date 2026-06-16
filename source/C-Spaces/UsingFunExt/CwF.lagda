@@ -9,7 +9,7 @@ the basic CwF equalities needed in the concrete model.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import MLTT.Spartan
 open import UF.FunExt using (Fun-Ext; dfunext)

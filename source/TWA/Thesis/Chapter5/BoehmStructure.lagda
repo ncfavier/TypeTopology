@@ -3,7 +3,7 @@ Todd Waugh Ambridge, January 2024
 # Structural properties of ternary Boehm encodings
 
 \begin{code}
-{-# OPTIONS --without-K --safe #-}
+{-# OPTIONS --safe #-}
 
 open import Integers.Addition renaming (_+_ to _ℤ+_)
 open import Notation.Order

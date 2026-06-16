@@ -3,7 +3,7 @@ Todd Waugh Ambridge, January 2024
 # Uniform continuity of sequence functions
 
 \begin{code}
-{-# OPTIONS --without-K --safe #-}
+{-# OPTIONS --safe #-}
 
 open import MLTT.Spartan
 

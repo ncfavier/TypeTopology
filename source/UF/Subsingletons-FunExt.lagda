@@ -11,7 +11,7 @@ About (sub)singletons using function extensionality.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module UF.Subsingletons-FunExt where
 

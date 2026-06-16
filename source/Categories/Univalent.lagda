@@ -4,7 +4,7 @@ Definition of a (univalent) category.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import UF.Sets
 open import UF.Sets-Properties

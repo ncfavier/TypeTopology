@@ -5,7 +5,7 @@ notions and properties are in UF.SubtypeClassifier-Properties.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module UF.SubtypeClassifier where
 

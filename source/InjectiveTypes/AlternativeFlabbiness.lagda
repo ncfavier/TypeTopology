@@ -26,7 +26,7 @@ awkward names such as "is-subterminal-subset".
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import UF.FunExt
 

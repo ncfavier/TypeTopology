@@ -3,7 +3,7 @@ Todd Waugh Ambridge, January 2024
 # Ternary signed-digit encodings
 
 \begin{code}
-{-# OPTIONS --without-K --safe #-}
+{-# OPTIONS --safe #-}
 
 open import MLTT.Spartan
 open import UF.DiscreteAndSeparated

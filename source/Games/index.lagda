@@ -4,7 +4,7 @@ additions 2024-2025.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module Games.index where
 

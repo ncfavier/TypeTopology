@@ -8,7 +8,7 @@ type we consider, and we name it ≡.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module ContinuityAxiom.FalseWithoutIdentityTypes where
 

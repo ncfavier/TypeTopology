@@ -14,7 +14,7 @@ Martin Escardo, 3 February 2021.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import MLTT.Spartan hiding (_^_)
 

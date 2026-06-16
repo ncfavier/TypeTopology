@@ -33,7 +33,7 @@ correctness. (But we don't prove efficiency theorems.)
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K --no-exact-split #-}
+{-# OPTIONS --safe --no-exact-split #-}
 
 \end{code}
 

@@ -11,7 +11,7 @@ Various.LawvereFPT.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module Various.CantorTheoremForEmbeddings where
 

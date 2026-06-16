@@ -1,6 +1,6 @@
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module CoNaturals.Type2 where
 

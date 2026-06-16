@@ -5,7 +5,7 @@ presence of propositional truncations or function extensionality.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module Quotient.GivesSetReplacement where
 

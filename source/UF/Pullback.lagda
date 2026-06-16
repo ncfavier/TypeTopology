@@ -10,7 +10,7 @@ This is loosely based on
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module UF.Pullback where
 

@@ -17,7 +17,7 @@ and
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module TypeTopology.DisconnectedTypes where
 

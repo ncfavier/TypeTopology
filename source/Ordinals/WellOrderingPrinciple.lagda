@@ -11,7 +11,7 @@ of ordinals agree.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K --lossy-unification #-}
+{-# OPTIONS --safe --lossy-unification #-}
 
 open import MLTT.Spartan
 open import NotionsOfDecidability.Decidable

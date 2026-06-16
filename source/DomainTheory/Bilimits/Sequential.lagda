@@ -4,7 +4,7 @@ We specialize the work of Directed.lagda to ℕ-indexed diagrams.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import MLTT.Spartan
 open import UF.PropTrunc

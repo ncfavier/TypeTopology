@@ -5,7 +5,7 @@ https://mathstodon.xyz/@MartinEscardo/109395006766077334
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module Factorial.index where
 

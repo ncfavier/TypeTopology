@@ -3,7 +3,7 @@ Todd Waugh Ambridge, January 2024
 # Ternary Boehm encodings of real numbers
 
 \begin{code}
-{-# OPTIONS --without-K --safe #-}
+{-# OPTIONS --safe #-}
 
 open import Integers.Addition renaming (_+_ to _ℤ+_;  _-_ to _ℤ-_)
 open import Integers.Negation renaming (-_ to ℤ-_ )

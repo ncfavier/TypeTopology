@@ -36,7 +36,7 @@ notes:
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module UF.SIP-Examples where
 

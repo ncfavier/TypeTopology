@@ -4,7 +4,7 @@ In this file I define rational numbers.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import Integers.Multiplication renaming (_*_ to _ℤ*_)
 open import Integers.Negation

@@ -21,7 +21,7 @@ agnostic, we define the notion of limit point as follows.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module TypeTopology.LimitPoints where
 

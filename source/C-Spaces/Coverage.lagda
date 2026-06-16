@@ -2,7 +2,7 @@ Chuangjie Xu 2012, ported to TypeTopology in 2025
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module C-Spaces.Coverage where
 

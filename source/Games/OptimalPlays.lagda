@@ -4,7 +4,7 @@ We define optimal moves and optimal plays for sequential games.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import MLTT.Spartan hiding (𝓤)
 

@@ -7,7 +7,7 @@ loop spaces (see the module Ω-trivial-criterion).
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module AlgebraicStructuresForcingSethood.Majority-streamlined where
 

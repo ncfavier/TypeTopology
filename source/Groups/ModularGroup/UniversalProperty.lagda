@@ -14,7 +14,7 @@ free group on generators ⟨s,r⟩ quotiented by the relations s² = r³ = 1.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module Groups.ModularGroup.UniversalProperty where
 

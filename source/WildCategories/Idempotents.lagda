@@ -1,7 +1,7 @@
 Jon Sterling and Mike Shulman, September 2023.
 
 \begin{code}
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module WildCategories.Idempotents where
 

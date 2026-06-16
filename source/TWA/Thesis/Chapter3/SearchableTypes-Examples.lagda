@@ -3,7 +3,7 @@ Todd Waugh Ambridge, January 2024
 # Examples of uniformly continuous searchable closeness spaces
 
 \begin{code}
-{-# OPTIONS --without-K --safe #-}
+{-# OPTIONS --safe #-}
 
 open import MLTT.Spartan
 open import UF.FunExt

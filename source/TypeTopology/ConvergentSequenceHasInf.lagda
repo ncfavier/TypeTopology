@@ -7,7 +7,7 @@ witnesses can be found.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import UF.FunExt
 open import MLTT.Spartan

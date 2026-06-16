@@ -8,7 +8,7 @@ Aug 18, 2021
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import Groups.Type
 open import MLTT.Spartan

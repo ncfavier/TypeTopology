@@ -2,7 +2,7 @@ Martin Escardo, Paulo Oliva, June 2024
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import MLTT.Spartan
 

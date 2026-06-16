@@ -9,7 +9,7 @@ inside the extended language.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module C-Spaces.Syntax.SystemTWithFan where
 

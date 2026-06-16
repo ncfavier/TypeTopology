@@ -4,7 +4,7 @@ Module for both finite and infinite sequences of boolean 𝟚
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module C-Spaces.Preliminaries.Sequence where
 

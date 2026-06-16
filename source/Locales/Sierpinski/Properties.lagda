@@ -6,7 +6,7 @@ date-completed: 2024-02-12
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K --lossy-unification #-}
+{-# OPTIONS --safe --lossy-unification #-}
 
 open import UF.FunExt
 open import UF.Logic

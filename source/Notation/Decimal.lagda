@@ -7,7 +7,7 @@ See https://agda.readthedocs.io/en/latest/language/literal-overloading.html
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module Notation.Decimal where
 

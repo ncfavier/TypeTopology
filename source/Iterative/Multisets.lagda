@@ -7,7 +7,7 @@ this file. All the results of this file are in Håkon Gylterud [3].
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import MLTT.Spartan
 

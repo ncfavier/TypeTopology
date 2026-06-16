@@ -5,7 +5,7 @@ definition of dcpo from the `DomainTheory` development due to Tom de Jong.
 
 \begin{code}[hide]
 
-{-# OPTIONS --safe --without-K --lossy-unification #-}
+{-# OPTIONS --safe --lossy-unification #-}
 
 open import MLTT.Spartan
 open import Slice.Family

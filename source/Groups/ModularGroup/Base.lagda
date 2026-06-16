@@ -14,7 +14,7 @@ and transport.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module Groups.ModularGroup.Base where
 

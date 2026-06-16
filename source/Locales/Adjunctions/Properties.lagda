@@ -17,7 +17,7 @@ to apply them to distributive lattices, generalizing them has become necessary.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import MLTT.Spartan
 open import UF.FunExt

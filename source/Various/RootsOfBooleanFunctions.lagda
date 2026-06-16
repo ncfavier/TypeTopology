@@ -45,7 +45,7 @@ given n, and prove that it indeed gives a putative root.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module Various.RootsOfBooleanFunctions where
 

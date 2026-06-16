@@ -31,7 +31,7 @@ This accompanies the PhD thesis
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module DomainTheory.index where
 

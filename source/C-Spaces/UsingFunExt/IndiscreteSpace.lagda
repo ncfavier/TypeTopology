@@ -2,7 +2,7 @@ Chuangjie Xu 2014 (ported to TypeTopology in 2025)
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import MLTT.Spartan hiding (_+_)
 open import UF.FunExt using (naive-funext)

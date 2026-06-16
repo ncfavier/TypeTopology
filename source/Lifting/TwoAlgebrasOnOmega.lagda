@@ -37,7 +37,7 @@ really be able to claim that our results belong to the realm of
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import MLTT.Spartan
 open import UF.FunExt

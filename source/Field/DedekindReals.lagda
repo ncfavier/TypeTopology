@@ -2,7 +2,7 @@ Andrew Sneap, 7 February 2021
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K --lossy-unification #-}
+{-# OPTIONS --safe --lossy-unification #-}
 
 
 open import UF.PropTrunc

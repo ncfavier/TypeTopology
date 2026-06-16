@@ -6,7 +6,7 @@ The (usual) order on the dyadic rationals
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import MLTT.Spartan
 open import DyadicsInductive.Dyadics

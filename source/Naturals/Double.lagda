@@ -2,7 +2,7 @@ Double function on natural nuumbers.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module Naturals.Double where
 

@@ -2,7 +2,7 @@ One-element type properties.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module MLTT.Unit-Properties where
 

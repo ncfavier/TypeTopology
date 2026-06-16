@@ -31,7 +31,7 @@ following paper:
 
 \begin{code}
 
-{-# OPTIONS --without-K --safe #-}
+{-# OPTIONS --safe #-}
 
 module EffectfulForcing.Internal.AnotherCorrectnessProof where
 

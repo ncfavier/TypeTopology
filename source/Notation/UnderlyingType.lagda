@@ -4,7 +4,7 @@ Type-class for notation for underlying things.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module Notation.UnderlyingType where
 

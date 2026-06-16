@@ -64,7 +64,7 @@ because the type (Σ y ꞉ 𝕍 , y ∈ x) of elements contained in x is a large
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K --lossy-unification #-}
+{-# OPTIONS --safe --lossy-unification #-}
 
 open import MLTT.Spartan
 

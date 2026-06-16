@@ -3,7 +3,7 @@ Todd Waugh Ambridge, January 2024
 # Verification of signed-digit operations
 
 \begin{code}
-{-# OPTIONS --without-K --safe #-}
+{-# OPTIONS --safe #-}
 
 open import MLTT.Spartan
 open import UF.FunExt

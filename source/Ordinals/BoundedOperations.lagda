@@ -8,7 +8,7 @@ file offer more explanation as the development continues.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import UF.Univalence
 open import UF.PropTrunc

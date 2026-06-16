@@ -10,7 +10,7 @@ frame of which is the frame of ideals over `L`.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import UF.PropTrunc
 open import UF.FunExt

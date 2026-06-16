@@ -7,7 +7,7 @@ For more comments and explanations, see the original files.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import MLTT.Spartan
 

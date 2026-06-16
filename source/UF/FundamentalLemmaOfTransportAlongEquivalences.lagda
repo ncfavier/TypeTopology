@@ -9,7 +9,7 @@ transport along equivalences".
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module UF.FundamentalLemmaOfTransportAlongEquivalences where
 

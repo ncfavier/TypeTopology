@@ -2,7 +2,7 @@ Two-point type.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module MLTT.Two where
 

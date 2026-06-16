@@ -10,7 +10,7 @@ to Freyd [1]. Our proof is not based on [1], though.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import MLTT.Spartan
 open import MLTT.Plus-Properties

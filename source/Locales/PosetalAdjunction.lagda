@@ -4,7 +4,7 @@ This module was originally called `GaloisConnection.lagda`.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import MLTT.Spartan
 open import UF.Base

@@ -12,7 +12,7 @@ points of `Patch(Scott(𝓓))`.
 
 \begin{code}[hide]
 
-{-# OPTIONS --safe --without-K --lossy-unification #-}
+{-# OPTIONS --safe --lossy-unification #-}
 
 open import MLTT.Spartan
 open import UF.FunExt

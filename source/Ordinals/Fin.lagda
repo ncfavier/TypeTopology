@@ -5,7 +5,7 @@ Fin n is an ordinal
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K --lossy-unification #-}
+{-# OPTIONS --safe --lossy-unification #-}
 
 module Ordinals.Fin where
 

@@ -2,7 +2,7 @@ Natural numbers
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module MLTT.NaturalNumbers where
 

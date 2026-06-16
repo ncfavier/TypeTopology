@@ -19,7 +19,7 @@ sequential colimits, it is equivalent to a small type by the results of [1].
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import UF.PropTrunc
 

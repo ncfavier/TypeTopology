@@ -3,7 +3,7 @@ Andrew Swan, 7th Februrary 2024, definition of Σ-closed subuniverse added
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module Modal.Subuniverse where
 

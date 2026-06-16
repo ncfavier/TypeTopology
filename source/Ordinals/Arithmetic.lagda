@@ -4,7 +4,7 @@ Some operations and constructions on ordinals.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import UF.FunExt
 

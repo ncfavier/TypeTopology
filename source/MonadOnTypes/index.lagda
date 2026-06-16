@@ -11,7 +11,7 @@ sense of HoTT/UF or higher category theory.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module MonadOnTypes.index where
 

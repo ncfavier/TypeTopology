@@ -4,7 +4,7 @@ Earlier version: 18 September 2020
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import SyntheticHomotopyTheory.Circle.Integers
 

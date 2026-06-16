@@ -3,7 +3,7 @@ Todd Waugh Ambridge, January 2024
 # Parametric Regression
 
 \begin{code}
-{-# OPTIONS --without-K --safe #-}
+{-# OPTIONS --safe #-}
 
 open import UF.FunExt
 open import Quotient.Type

@@ -4,7 +4,7 @@ The swap automorphism.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module Factorial.Swap where
 

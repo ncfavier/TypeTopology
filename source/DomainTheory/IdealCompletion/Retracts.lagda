@@ -25,7 +25,7 @@ Idl(B,⊑) and analogous remarks apply in this case.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K --lossy-unification #-}
+{-# OPTIONS --safe --lossy-unification #-}
 
 open import MLTT.Spartan hiding (J)
 

@@ -5,7 +5,7 @@ under composition with the identity automorphism as the unit.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import UF.FunExt
 

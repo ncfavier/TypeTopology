@@ -4,7 +4,7 @@ Constructive taboos.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module Taboos.index where
 

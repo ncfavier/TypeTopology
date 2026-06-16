@@ -4,7 +4,7 @@ Type-class for notation for strict orders.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module Notation.Order where
 

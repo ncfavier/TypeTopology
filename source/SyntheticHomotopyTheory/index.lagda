@@ -2,7 +2,7 @@ Tom de Jong, 20 October 2025.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module SyntheticHomotopyTheory.index where
 

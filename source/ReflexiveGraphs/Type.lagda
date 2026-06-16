@@ -8,7 +8,7 @@ treatment in "Reflexive graph lenses in univalent foundations"
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module ReflexiveGraphs.Type where
 

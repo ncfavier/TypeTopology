@@ -24,7 +24,7 @@ so our monads don't need to be endofunctors, in the sense of [1].
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module RelativeMonadOnStructuredTypes.index where
 

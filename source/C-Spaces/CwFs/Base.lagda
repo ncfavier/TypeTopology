@@ -7,7 +7,7 @@ modularity and clarity of the core definitions.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module C-Spaces.CwFs.Base where
 

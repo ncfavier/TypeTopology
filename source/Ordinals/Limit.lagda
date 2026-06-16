@@ -6,7 +6,7 @@ Limit ordinals and suprema of families of ordinals.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K --lossy-unification #-}
+{-# OPTIONS --safe --lossy-unification #-}
 
 open import UF.Univalence
 

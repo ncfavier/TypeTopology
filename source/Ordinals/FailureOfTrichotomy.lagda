@@ -22,7 +22,7 @@ then the finiteness of u is decidable, which amounts to LPO.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import UF.Univalence
 open import UF.PropTrunc

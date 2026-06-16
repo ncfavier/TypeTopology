@@ -5,7 +5,7 @@ another file.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K --no-exact-split #-}
+{-# OPTIONS --safe --no-exact-split #-}
 
 
 module Games.TicTacToe2 where

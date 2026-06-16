@@ -7,7 +7,7 @@ constructions such as maxima and least witnesses.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K --no-exact-split #-}
+{-# OPTIONS --safe --no-exact-split #-}
 
 module C-Spaces.Preliminaries.Naturals.Order where
 

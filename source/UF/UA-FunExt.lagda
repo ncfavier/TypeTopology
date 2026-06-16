@@ -11,7 +11,7 @@ depend on univalence.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module UF.UA-FunExt where
 

@@ -9,7 +9,7 @@ using dependent types. This observation was made independently by both of us.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import UF.FunExt
 

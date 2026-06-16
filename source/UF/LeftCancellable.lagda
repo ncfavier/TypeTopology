@@ -4,7 +4,7 @@ Properties of left cancellable maps.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module UF.LeftCancellable where
 

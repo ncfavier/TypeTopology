@@ -38,7 +38,7 @@ pruning in the file GamesExperimental2.alpha-beta).
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import MonadOnTypes.K
 open import RelativeMonadOnStructuredTypes.OneSigmaStructure

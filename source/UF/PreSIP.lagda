@@ -7,7 +7,7 @@ rather than an equivalence.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module UF.PreSIP where
 

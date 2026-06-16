@@ -4,7 +4,7 @@ Split out from the now-deprecated `CompactRegular` module.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K --lossy-unification #-}
+{-# OPTIONS --safe --lossy-unification #-}
 
 open import MLTT.Spartan hiding (𝟚)
 open import UF.PropTrunc

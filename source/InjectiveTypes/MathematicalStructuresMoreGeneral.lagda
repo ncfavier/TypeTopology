@@ -17,7 +17,7 @@ is the first example that make uses of the added generality of this file.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K --lossy-unification #-}
+{-# OPTIONS --safe --lossy-unification #-}
 
 import InjectiveTypes.MathematicalStructures -- For comparison only.
 

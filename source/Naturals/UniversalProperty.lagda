@@ -8,7 +8,7 @@ here from nondependent functions to dependent functions.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module Naturals.UniversalProperty where
 

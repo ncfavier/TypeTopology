@@ -6,7 +6,7 @@ Cluster module for inductively defined dyadic rationals.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module DyadicsInductive.index where
 

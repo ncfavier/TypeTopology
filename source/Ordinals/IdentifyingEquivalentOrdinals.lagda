@@ -39,7 +39,7 @@ must contradict the K-axiom.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module Ordinals.IdentifyingEquivalentOrdinals where
 

@@ -9,7 +9,7 @@ This discussion is inconclusive for the moment.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module gist.transport-discussion where
 

@@ -20,7 +20,7 @@ closed sublocales of Ω in this topos.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import MLTT.Plus-Properties
 open import MLTT.Spartan

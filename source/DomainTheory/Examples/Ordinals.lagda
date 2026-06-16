@@ -6,7 +6,7 @@ dcpo which does not have a small basis (even impredicatively).
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import MLTT.Spartan
 

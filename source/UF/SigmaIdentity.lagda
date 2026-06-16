@@ -19,7 +19,7 @@ Conventions.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module UF.SigmaIdentity where
 

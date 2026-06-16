@@ -11,7 +11,7 @@ I will keep this file as it is, so that the above discussion can be understood i
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module gist.wrong-proofs where
 

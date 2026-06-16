@@ -10,7 +10,7 @@ https://doi.org/10.1109/LICS.2001.932488
 # Formalisation of the Escardo-Simpson interval object
 
 \begin{code}
-{-# OPTIONS --without-K --safe #-}
+{-# OPTIONS --safe #-}
 
 open import UF.FunExt
 open import MLTT.Spartan

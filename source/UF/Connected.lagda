@@ -8,7 +8,7 @@ but increases universe levels. We start with that formulation.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import MLTT.Spartan
 open import UF.PropTrunc

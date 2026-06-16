@@ -7,7 +7,7 @@ date-completed: 2024-09-17
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import UF.FunExt
 open import UF.PropTrunc

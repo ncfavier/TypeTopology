@@ -10,7 +10,7 @@ will be broken down into smaller modules.
 
 \begin{code}[hide]
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import MLTT.Spartan hiding (J)
 open import UF.FunExt

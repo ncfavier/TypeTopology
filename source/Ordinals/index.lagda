@@ -2,7 +2,7 @@ Martin Escardo, with additions by others, indicated below.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module Ordinals.index where
 

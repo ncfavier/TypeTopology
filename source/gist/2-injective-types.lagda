@@ -18,7 +18,7 @@ The motivation for this discussion is two-fold:
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K --lossy-unification #-}
+{-# OPTIONS --safe --lossy-unification #-}
 
 open import UF.FunExt
 

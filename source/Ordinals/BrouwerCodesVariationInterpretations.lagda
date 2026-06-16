@@ -27,7 +27,7 @@ univalent notion of ordinal (as introduced in the HoTT Book).
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import MLTT.Spartan
 open import UF.FunExt

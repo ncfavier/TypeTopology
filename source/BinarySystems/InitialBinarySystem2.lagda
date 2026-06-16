@@ -10,7 +10,7 @@ a set.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module BinarySystems.InitialBinarySystem2 where
 

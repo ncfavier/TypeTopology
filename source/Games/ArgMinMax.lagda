@@ -5,7 +5,7 @@ We have various versions of argmin and argmax with different assumptions.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module Games.ArgMinMax where
 

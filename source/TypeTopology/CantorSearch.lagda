@@ -13,7 +13,7 @@ sequences to equal booleans.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import MLTT.Spartan
 open import MLTT.Two-Properties

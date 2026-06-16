@@ -6,7 +6,7 @@ are Church encoded.
 
 \begin{code}
 
-{-# OPTIONS --without-K --safe #-}
+{-# OPTIONS --safe #-}
 
 module EffectfulForcing.MFPSAndVariations.Church where
 

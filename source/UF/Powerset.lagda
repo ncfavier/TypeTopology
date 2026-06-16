@@ -5,7 +5,7 @@ and has been moved to UF.Powerset-MultiUniverse.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module UF.Powerset where
 

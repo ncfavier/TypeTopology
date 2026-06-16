@@ -4,7 +4,7 @@ In this file I define the constructive field axioms.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import MLTT.Spartan renaming (_+_ to _∔_)
 

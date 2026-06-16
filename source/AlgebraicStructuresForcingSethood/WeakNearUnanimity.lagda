@@ -41,7 +41,7 @@ WARNING!  I have used this exercise to learn some intricacies of Agda, so the
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 module AlgebraicStructuresForcingSethood.WeakNearUnanimity where
 
 open import MLTT.Universes

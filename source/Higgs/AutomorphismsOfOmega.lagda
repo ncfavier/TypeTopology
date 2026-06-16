@@ -13,7 +13,7 @@ We prove the main results of [1] and [2] about automorphisms of Ω.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import MLTT.Spartan
 open import UF.Embeddings

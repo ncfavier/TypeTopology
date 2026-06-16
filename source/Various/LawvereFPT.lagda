@@ -19,7 +19,7 @@ See also the file Various.CantorTheoremForEmbeddings by Jon Sterling.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module Various.LawvereFPT where
 

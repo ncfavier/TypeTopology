@@ -11,7 +11,7 @@ and the development found in the agda-unimath library
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import UF.FunExt
 

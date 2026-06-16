@@ -4,7 +4,7 @@ Sets (0-types).
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module UF.Sets where
 

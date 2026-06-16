@@ -29,7 +29,7 @@ is postulated - any non-MLTT axiom has to be an explicit assumption
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import MLTT.Spartan
 

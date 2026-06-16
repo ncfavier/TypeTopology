@@ -4,7 +4,7 @@ The type of partial elements of a type (or lifting).
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import MLTT.Spartan
 

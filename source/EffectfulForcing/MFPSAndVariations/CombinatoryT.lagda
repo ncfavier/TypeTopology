@@ -5,7 +5,7 @@ semantics.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module EffectfulForcing.MFPSAndVariations.CombinatoryT where
 

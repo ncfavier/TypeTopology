@@ -5,7 +5,7 @@ imply LPO.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K --lossy-unification #-}
+{-# OPTIONS --safe --lossy-unification #-}
 
 module Taboos.MarkovsPrinciple where
 

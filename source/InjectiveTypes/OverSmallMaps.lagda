@@ -4,7 +4,7 @@ Algebraic injectivity over small maps.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import UF.FunExt
 

@@ -5,7 +5,7 @@ submonad of the monad of lists without repetitions.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import UF.FunExt
 

@@ -73,7 +73,7 @@ TODO. It would be good to formalize this here in TypeTopology.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 \end{code}
 

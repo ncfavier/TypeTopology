@@ -4,7 +4,7 @@ Built-in, with the notation (x : X) → A x for Π A.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module MLTT.Pi where
 

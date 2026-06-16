@@ -7,7 +7,7 @@ July 1, 2021
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 
 open import Groups.Type renaming (_≅_ to _≣_)

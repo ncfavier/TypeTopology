@@ -14,7 +14,7 @@ fans' definition as it simplifies many proofs later on.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module ReflexiveGraphs.Univalent where
 

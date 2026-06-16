@@ -6,7 +6,7 @@ Taboos involving ordinal exponentiation.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K --lossy-unification #-}
+{-# OPTIONS --safe --lossy-unification #-}
 
 open import UF.Univalence
 open import UF.PropTrunc

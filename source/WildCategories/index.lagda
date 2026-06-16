@@ -4,7 +4,7 @@ Arguments due to Mike Shulman, typed into Agda by Jon Sterling.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module WildCategories.index where
 

@@ -2,7 +2,7 @@ Anna Williams 29 January 2026
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import MLTT.Spartan
 open import Categories.Pre

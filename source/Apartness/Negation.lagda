@@ -9,7 +9,7 @@ https://nforum.ncatlab.org/discussion/8282/points-of-the-localic-quotient-with-r
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import UF.PropTrunc
 

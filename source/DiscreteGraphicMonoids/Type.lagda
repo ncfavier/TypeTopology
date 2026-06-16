@@ -4,7 +4,7 @@ The type of discrete graphic monoids.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module DiscreteGraphicMonoids.Type where
 

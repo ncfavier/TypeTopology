@@ -19,7 +19,7 @@ than requiring propositional proofs.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module Groups.ModularGroup.Type where
 

@@ -19,7 +19,7 @@ convention here is that propositions are at level zero (apologies).
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import MLTT.Spartan
 open import UF.Univalence

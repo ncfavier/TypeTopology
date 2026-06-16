@@ -5,7 +5,7 @@ presence of function extensionality.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module Quotient.GivesPropTrunc where
 

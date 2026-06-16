@@ -7,7 +7,7 @@ will be broken down into smaller modules.
 
 \begin{code}[hide]
 
-{-# OPTIONS --safe --without-K --lossy-unification #-}
+{-# OPTIONS --safe --lossy-unification #-}
 
 open import UF.FunExt
 open import UF.PropTrunc

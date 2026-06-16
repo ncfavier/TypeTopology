@@ -14,7 +14,7 @@ module and the one in `ScottLocale.Definition`
 
 \begin{code}[hide]
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import MLTT.Spartan
 open import Slice.Family

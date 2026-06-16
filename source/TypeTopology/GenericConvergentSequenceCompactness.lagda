@@ -14,7 +14,7 @@ searchable, which amounts to Theorem-3·6 of the paper
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import MLTT.Spartan
 open import UF.FunExt

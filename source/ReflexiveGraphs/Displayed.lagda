@@ -11,7 +11,7 @@ consists of a type family B : A → Type together with an reflexive relation
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module ReflexiveGraphs.Displayed where
 

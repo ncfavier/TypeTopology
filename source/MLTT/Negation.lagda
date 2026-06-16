@@ -2,7 +2,7 @@ Negation (and emptiness).
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module MLTT.Negation where
 

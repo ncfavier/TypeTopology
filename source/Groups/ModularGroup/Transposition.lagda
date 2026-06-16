@@ -12,7 +12,7 @@ or that inverse pairs appear symmetrically in relations.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module Groups.ModularGroup.Transposition where
 

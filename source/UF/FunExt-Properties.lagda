@@ -4,7 +4,7 @@ Properties of function extensionality.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module UF.FunExt-Properties where
 

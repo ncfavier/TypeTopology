@@ -7,7 +7,7 @@ We observe some closure properties of univalent reflexive graphs
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module ReflexiveGraphs.UnivalentClosureProperties where
 

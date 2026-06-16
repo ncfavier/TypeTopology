@@ -6,7 +6,7 @@ without higher-inductive types other than propositional truncation.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import MLTT.Spartan
 

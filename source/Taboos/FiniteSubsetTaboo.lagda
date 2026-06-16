@@ -9,7 +9,7 @@ proof I ended up writing here ended up being a bit different.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import UF.FunExt
 open import UF.PropTrunc

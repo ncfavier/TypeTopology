@@ -9,7 +9,7 @@ use the language.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module C-Spaces.Syntax.SystemT where
 

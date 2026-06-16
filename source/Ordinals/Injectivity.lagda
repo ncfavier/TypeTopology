@@ -6,7 +6,7 @@ The type of ordinals is (algebraically) injective.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import UF.FunExt
 

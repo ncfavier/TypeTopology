@@ -7,7 +7,7 @@ the least element and binary joins.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module OrderedTypes.JoinSemiLattices where
 

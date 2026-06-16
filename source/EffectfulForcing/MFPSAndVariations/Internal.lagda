@@ -9,7 +9,7 @@ paper.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module EffectfulForcing.MFPSAndVariations.Internal where
 

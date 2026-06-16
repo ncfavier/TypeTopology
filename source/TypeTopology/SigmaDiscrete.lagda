@@ -5,7 +5,7 @@ look like?
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module TypeTopology.SigmaDiscrete where
 

@@ -13,7 +13,7 @@ terms of Hydra(n).
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module gist.Hydra where
 

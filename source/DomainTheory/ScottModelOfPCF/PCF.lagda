@@ -5,7 +5,7 @@ Includes (reflexive transitive closure of) operational semantics.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import UF.PropTrunc
 

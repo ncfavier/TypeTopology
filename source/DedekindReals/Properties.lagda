@@ -4,7 +4,7 @@ In this file, I prove that the Reals are arithmetically located.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import MLTT.Spartan renaming (_+_ to _∔_)
 

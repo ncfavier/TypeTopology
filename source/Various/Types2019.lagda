@@ -13,7 +13,7 @@ Types 2019 meeting
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module Various.Types2019 where
 

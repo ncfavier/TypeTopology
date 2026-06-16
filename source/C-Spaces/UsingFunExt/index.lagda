@@ -16,7 +16,7 @@ T-definable functions cannot in general be expected to normalize to numerals.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module C-Spaces.UsingFunExt.index where
 

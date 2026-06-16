@@ -5,7 +5,7 @@ existence.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module Fin.Choice where
 

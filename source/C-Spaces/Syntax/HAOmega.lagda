@@ -7,7 +7,7 @@ formulas, together with the particular formula expressing uniform continuity.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module C-Spaces.Syntax.HAOmega where
 

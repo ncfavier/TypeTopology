@@ -13,7 +13,7 @@ https://arxiv.org/abs/2504.21551
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import MLTT.Spartan hiding (_+_)
 open import Naturals.Addition

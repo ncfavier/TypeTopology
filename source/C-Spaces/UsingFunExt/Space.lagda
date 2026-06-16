@@ -2,7 +2,7 @@ Chuangjie Xu 2012 (updated in February 2015, ported to TypeTopology in 2025)
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module C-Spaces.UsingFunExt.Space where
 

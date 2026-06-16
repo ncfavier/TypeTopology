@@ -39,7 +39,7 @@ We assume a given type R of outcomes for games as a module parameter.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K  #-}
+{-# OPTIONS --safe  #-}
 
 open import MLTT.Spartan hiding (J)
 

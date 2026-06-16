@@ -57,7 +57,7 @@ assumption, it is a set, and excluded middle applies to propositions
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module UF.Choice where
 

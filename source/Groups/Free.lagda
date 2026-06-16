@@ -35,7 +35,7 @@ need more work, which is explained below.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K --no-exact-split --lossy-unification #-}
+{-# OPTIONS --safe --no-exact-split --lossy-unification #-}
 
 module Groups.Free where
 

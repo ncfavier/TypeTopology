@@ -7,7 +7,7 @@ Hence, in particular, we see that ω = sup (λ n → Fin n), since
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import UF.Univalence
 open import UF.PropTrunc

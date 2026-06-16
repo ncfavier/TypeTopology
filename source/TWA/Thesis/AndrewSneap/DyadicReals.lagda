@@ -3,7 +3,7 @@ Andrew Sneap, April 2023
 Note that this file is incomplete.
 
 \begin{code}
-{-# OPTIONS --without-K --safe  #-}
+{-# OPTIONS --safe  #-}
 
 open import MLTT.Spartan
 open import Notation.Order

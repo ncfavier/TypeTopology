@@ -13,7 +13,7 @@ Associativity then follows by generator induction.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module Groups.ModularGroup.Multiplication where
 

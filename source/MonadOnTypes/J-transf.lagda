@@ -5,7 +5,7 @@ monad JT X := (X → T R) → T X.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import MLTT.Spartan hiding (J)
 

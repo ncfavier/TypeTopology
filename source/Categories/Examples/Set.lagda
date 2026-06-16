@@ -4,7 +4,7 @@ The Category of Sets
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import Categories.Wild
 open import Categories.Pre

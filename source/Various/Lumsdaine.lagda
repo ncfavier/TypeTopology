@@ -11,7 +11,7 @@ J'-comp) with a "propositional computation rule" J'-comp for J'.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import MLTT.Universes
 

@@ -6,7 +6,7 @@ https://grossack.site/tags/life-in-the-topological-topos/
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module TypeTopology.index where
 

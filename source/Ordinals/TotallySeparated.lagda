@@ -9,7 +9,7 @@ general, and hence isn't totally separated itself.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import UF.FunExt
 

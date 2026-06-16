@@ -69,7 +69,7 @@ We will start with some very minimal imports.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 module AlgebraicStructuresForcingSethood.Majority where
 
 open import MLTT.Universes

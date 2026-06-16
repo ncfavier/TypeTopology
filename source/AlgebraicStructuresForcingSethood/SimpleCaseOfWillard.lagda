@@ -46,7 +46,7 @@ We start with some library for ternary idempotent functions.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 module AlgebraicStructuresForcingSethood.SimpleCaseOfWillard where
 
 open import MLTT.Universes

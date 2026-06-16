@@ -2,7 +2,7 @@ Martin Escardo 31 Jan 2019
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import MLTT.Spartan
 

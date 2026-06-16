@@ -23,7 +23,7 @@ but the constructions still work.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module Ordinals.WellOrderExtension where
 

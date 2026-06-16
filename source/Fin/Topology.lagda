@@ -7,7 +7,7 @@ using the corresponding properties for (finite) types.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module Fin.Topology where
 

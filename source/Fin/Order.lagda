@@ -2,7 +2,7 @@ Martin Escardo, 10th Dec 2019.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module Fin.Order where
 

@@ -7,7 +7,7 @@ We define what it means for displayed reflexive graph to be univalent
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module ReflexiveGraphs.DisplayedUnivalent where
 

@@ -28,7 +28,7 @@ sets) implies excluded middle
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module CantorSchroederBernstein.index where
 

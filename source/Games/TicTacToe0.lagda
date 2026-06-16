@@ -5,7 +5,7 @@ history dependent game.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module Games.TicTacToe0 where
 

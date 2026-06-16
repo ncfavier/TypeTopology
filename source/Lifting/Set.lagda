@@ -7,7 +7,7 @@ propositions and two instances of function extensionality.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import MLTT.Spartan
 

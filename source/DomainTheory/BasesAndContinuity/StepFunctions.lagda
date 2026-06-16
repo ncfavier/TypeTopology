@@ -13,7 +13,7 @@ completion, see below for details.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K --lossy-unification #-}
+{-# OPTIONS --safe --lossy-unification #-}
 -- The flag --lossy-unification roughly reduces the timechecking
 -- time by 50%.
 

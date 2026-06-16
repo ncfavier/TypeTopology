@@ -14,7 +14,7 @@ There are three submodules:
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module UF.SIP where
 

@@ -4,7 +4,7 @@ The lifting (aka partial-map classifier) monad.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module Lifting.index where
 

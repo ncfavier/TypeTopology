@@ -12,7 +12,7 @@ compactness, which we denote `is-compact-open'` and `is-compact-open''`.
 
 \begin{code}[hide]
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import MLTT.Spartan hiding (J)
 open import UF.FunExt

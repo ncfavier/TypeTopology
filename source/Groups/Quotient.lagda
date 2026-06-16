@@ -20,7 +20,7 @@ TODO: adapt to use (small) quotients defined in UF-Quotient
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import MLTT.Spartan
 open import Quotient.Type

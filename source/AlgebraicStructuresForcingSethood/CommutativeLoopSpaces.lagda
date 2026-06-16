@@ -30,7 +30,7 @@ formalization is referenced).
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module AlgebraicStructuresForcingSethood.CommutativeLoopSpaces where
 

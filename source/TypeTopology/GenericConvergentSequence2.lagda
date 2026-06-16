@@ -5,7 +5,7 @@ The isomorphism is proved in CoNaturals.Equivalence.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module TypeTopology.GenericConvergentSequence2 where
 

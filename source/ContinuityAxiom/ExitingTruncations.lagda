@@ -18,7 +18,7 @@ for any f : ₂ℕ → ℕ and n : ℕ.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module ContinuityAxiom.ExitingTruncations where
 

@@ -160,7 +160,7 @@ The Pradic-Brown argument rendered in HoTT/UF
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module CantorSchroederBernstein.CSB-TheoryLabLunch where
 

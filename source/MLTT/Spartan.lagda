@@ -7,7 +7,7 @@ identity types _＝_, and universes 𝓤, 𝓥, 𝓦, ....
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module MLTT.Spartan where
 

@@ -14,7 +14,7 @@ The formalization of the proof was completed on 2024-05-28.
 
 \begin{code}[hide]
 
-{-# OPTIONS --safe --without-K --lossy-unification #-}
+{-# OPTIONS --safe --lossy-unification #-}
 
 open import MLTT.List hiding ([_])
 open import MLTT.Spartan

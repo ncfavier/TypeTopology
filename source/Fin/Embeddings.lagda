@@ -2,7 +2,7 @@ Martin Escardo, sometime between 2014 and 2021.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module Fin.Embeddings where
 

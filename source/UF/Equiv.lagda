@@ -4,7 +4,7 @@ Notion of equivalence and its basic properties.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module UF.Equiv where
 

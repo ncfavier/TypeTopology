@@ -8,7 +8,7 @@ Based in part by the `Cubical.Functions.Logic` module UF.of `agda/cubical`.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module UF.Logic where
 

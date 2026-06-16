@@ -9,7 +9,7 @@ interchange laws are weak.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module UF.SemistrictIdentity where
 

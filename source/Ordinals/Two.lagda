@@ -4,7 +4,7 @@ An equivalent copy of the ordinal 𝟚₀, for convenience.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module Ordinals.Two where
 

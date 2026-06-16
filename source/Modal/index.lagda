@@ -8,7 +8,7 @@ following the following papers:
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module Modal.index where
 

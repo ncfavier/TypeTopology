@@ -9,7 +9,7 @@ Originally part of `ayberkt/formal-topology-in-UF`. Ported to TypeTopology on
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import MLTT.Spartan
 open import UF.FunExt

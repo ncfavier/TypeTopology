@@ -8,7 +8,7 @@ combinator for system T.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module EffectfulForcing.MFPSAndVariations.LambdaCalculusVersionOfMFPS where
 

@@ -13,7 +13,7 @@ all behavior. Together these express the universal property internally.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module Groups.ModularGroup.Induction where
 

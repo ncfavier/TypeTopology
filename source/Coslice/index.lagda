@@ -7,7 +7,7 @@ characterize path spaces, etc.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module Coslice.index where
 

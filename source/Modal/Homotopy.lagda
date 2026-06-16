@@ -4,7 +4,7 @@ This file contains some lemmas about precomposing embeddings onto homotopies.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module Modal.Homotopy where
 

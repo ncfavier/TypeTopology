@@ -6,7 +6,7 @@ Included are definitions of wild categories, precategories,
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module Categories.index where
 

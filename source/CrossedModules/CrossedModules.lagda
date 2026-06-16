@@ -9,7 +9,7 @@ Revision July 1, 2022
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import MLTT.Spartan hiding ( ₀ ; ₁)
 open import UF.PropTrunc

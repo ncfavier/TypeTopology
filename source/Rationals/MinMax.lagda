@@ -3,7 +3,7 @@ Andrew Sneap, February-March 2022
 In this file I define min and max for rationals.
 
 \begin{code}
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import MLTT.Spartan renaming (_+_ to _∔_)
 

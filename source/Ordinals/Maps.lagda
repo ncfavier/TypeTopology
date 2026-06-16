@@ -4,7 +4,7 @@ Various maps of ordinals, including equivalences.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 
 module Ordinals.Maps where

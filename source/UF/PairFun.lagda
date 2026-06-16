@@ -7,7 +7,7 @@ the resulting function.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module UF.PairFun where
 

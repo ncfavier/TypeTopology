@@ -23,7 +23,7 @@ constructively, well, taboos!
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module Taboos.WLPO where
 

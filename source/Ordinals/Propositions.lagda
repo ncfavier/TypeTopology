@@ -5,7 +5,7 @@ proposition. We prove additional properties here that require several imports.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import UF.Univalence
 

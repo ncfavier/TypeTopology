@@ -10,7 +10,7 @@ ordinal, (4) the type of ordinals is locally small.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import UF.Univalence
 

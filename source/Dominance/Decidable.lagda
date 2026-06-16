@@ -2,7 +2,7 @@ Martin Escardo, January 2018, May 2020
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module Dominance.Decidable where
 

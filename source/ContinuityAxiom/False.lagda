@@ -186,7 +186,7 @@ is not part of MLTT:
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module ContinuityAxiom.False where
 

@@ -8,7 +8,7 @@ Further properties and developments are in the file IdealCompletion-Properties.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import MLTT.Spartan hiding (J)
 

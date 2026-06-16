@@ -14,7 +14,7 @@ See also Ordinals.Exponentiation.index for an overview of the relevant files.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K --lossy-unification #-}
+{-# OPTIONS --safe --lossy-unification #-}
 
 \end{code}
 

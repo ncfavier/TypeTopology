@@ -2,7 +2,7 @@ Martin Escardo 2012
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module EffectfulForcing.MFPSAndVariations.Dialogue where
 

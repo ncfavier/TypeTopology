@@ -37,7 +37,7 @@ Applications:
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module Naturals.Binary where
 

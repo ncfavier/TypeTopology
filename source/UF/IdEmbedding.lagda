@@ -49,7 +49,7 @@ idea (*) in the weakened form discussed above.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module UF.IdEmbedding where
 

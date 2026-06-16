@@ -8,7 +8,7 @@ the weak limited principle of omniscience.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module CantorSchroederBernstein.CSB-WLPO where
 

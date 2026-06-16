@@ -57,7 +57,7 @@ structure theorem in a univalent setting.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module Duploids.index where
 

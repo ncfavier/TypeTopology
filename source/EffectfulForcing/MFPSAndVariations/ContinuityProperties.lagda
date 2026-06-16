@@ -8,7 +8,7 @@ First equivalence, for continuity, proved on 2023-06-13.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import UF.FunExt
 

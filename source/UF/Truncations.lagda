@@ -16,7 +16,7 @@ globally as many important properties hold in the absence of univalence.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import UF.FunExt
 

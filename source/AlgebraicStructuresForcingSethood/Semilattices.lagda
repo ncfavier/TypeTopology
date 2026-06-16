@@ -50,7 +50,7 @@ types. (We also don't make real use of universe polymorphism.)
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module AlgebraicStructuresForcingSethood.Semilattices where
 

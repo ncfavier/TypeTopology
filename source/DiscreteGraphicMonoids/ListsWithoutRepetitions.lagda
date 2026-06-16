@@ -4,7 +4,7 @@ The type of lists without repetitions, and various facts about it.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import UF.FunExt
 

@@ -4,7 +4,7 @@ The subtype Ordinalsᵀ of ordinals with a top element.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import UF.FunExt
 

@@ -7,7 +7,7 @@ original 2015 version was for the combinatory version of system T.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module EffectfulForcing.Internal.External where
 

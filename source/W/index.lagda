@@ -4,7 +4,7 @@ W-types.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module W.index where
 

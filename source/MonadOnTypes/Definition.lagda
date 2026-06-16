@@ -10,7 +10,7 @@ we have ℓ 𝓤 = 𝓤 ⊔ 𝓦.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import MLTT.Spartan
 open import UF.Equiv

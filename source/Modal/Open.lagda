@@ -8,7 +8,7 @@ https://doi.org/10.23638/LMCS-16(1:2)2020
 
 
 \begin{code}
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import MLTT.Spartan
 

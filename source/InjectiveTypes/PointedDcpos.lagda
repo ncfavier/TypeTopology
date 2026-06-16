@@ -8,7 +8,7 @@ algebraically injective with respect to embeddings of types in 𝓥.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import MLTT.Spartan
 

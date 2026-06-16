@@ -60,7 +60,7 @@ of a minimization endomap of Σ n ꞉ ℕ , A n. See the module UF.ExitPropTrunc
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module Naturals.ExitTruncation where
 

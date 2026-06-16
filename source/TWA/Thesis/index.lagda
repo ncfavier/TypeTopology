@@ -9,7 +9,7 @@ Doctor of Philosophy.
 https://arxiv.org/abs/2401.09270
 
 \begin{code}
-{-# OPTIONS --without-K --safe #-}
+{-# OPTIONS --safe #-}
 
 module TWA.Thesis.index where
 \end{code}

@@ -6,7 +6,7 @@ Generalized universes Jan 2026.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module MonadOnTypes.List where
 

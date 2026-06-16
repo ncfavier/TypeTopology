@@ -4,7 +4,7 @@ Closure properties of some ordinal constructions.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import UF.FunExt
 

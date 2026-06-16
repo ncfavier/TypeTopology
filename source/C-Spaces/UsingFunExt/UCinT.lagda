@@ -10,7 +10,7 @@ there.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import MLTT.Spartan hiding (_+_)
 open import UF.FunExt using (DN-funext)

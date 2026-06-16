@@ -2,7 +2,7 @@ Chuangjie Xu 2011, with changes by Martin Escardo later.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module Naturals.Addition where
 

@@ -4,7 +4,7 @@ Moved from the file InjectiveTypes.CounterExamples on 12 September 2024.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import UF.PropTrunc
 

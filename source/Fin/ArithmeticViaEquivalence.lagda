@@ -141,7 +141,7 @@ foundations in Agda notation).
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import MLTT.Spartan hiding (_^_)
 

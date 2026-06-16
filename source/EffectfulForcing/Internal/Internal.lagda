@@ -8,7 +8,7 @@ trees, with Church encoding, to functions of type (ι → ι) → ι.
 
 \begin{code}
 
-{-# OPTIONS --without-K --safe #-}
+{-# OPTIONS --safe #-}
 
 module EffectfulForcing.Internal.Internal where
 

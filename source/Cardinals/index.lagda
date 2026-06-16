@@ -4,7 +4,7 @@ Started 25 March 2023.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module Cardinals.index where
 

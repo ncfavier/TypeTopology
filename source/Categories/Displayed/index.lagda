@@ -9,7 +9,7 @@ http://dx.doi.org/10.23638/LMCS-15(1:20)2019.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module Categories.Displayed.index where
 

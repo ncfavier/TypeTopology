@@ -4,7 +4,7 @@ The type ℕ₋₂ of integers ≥ -2, used for truncation levels.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module UF.TruncationLevels where
 

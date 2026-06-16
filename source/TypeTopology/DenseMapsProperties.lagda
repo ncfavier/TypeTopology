@@ -8,7 +8,7 @@ We formalize a series of properties of dense maps.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module TypeTopology.DenseMapsProperties where
 

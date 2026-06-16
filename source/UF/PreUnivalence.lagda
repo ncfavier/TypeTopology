@@ -16,7 +16,7 @@ in the agda-unimath in February 2025 [2].
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module UF.PreUnivalence where
 

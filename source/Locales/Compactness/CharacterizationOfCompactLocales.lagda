@@ -7,7 +7,7 @@ date-completed: 2024-04-29
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K --lossy-unification #-}
+{-# OPTIONS --safe --lossy-unification #-}
 
 open import MLTT.Spartan hiding (J)
 open import UF.FunExt

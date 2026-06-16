@@ -23,7 +23,7 @@ also a proof that if A is a set then List A is a set.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import MLTT.Id
 open import MLTT.NaturalNumbers

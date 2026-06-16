@@ -5,7 +5,7 @@ the following modules.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module Apartness.index where
 

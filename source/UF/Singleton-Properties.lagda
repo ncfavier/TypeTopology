@@ -5,7 +5,7 @@ For now we will show that singletons are closed under Σ types and equivalence.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import MLTT.Spartan
 open import UF.Equiv

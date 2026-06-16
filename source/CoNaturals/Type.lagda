@@ -4,7 +4,7 @@ Interface file. Please use this rather than the 2012 file imported below.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module CoNaturals.Type where
 

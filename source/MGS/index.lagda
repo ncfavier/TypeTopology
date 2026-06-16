@@ -4,7 +4,7 @@ Modular version of https://github.com/martinescardo/HoTT-UF-Agda-Lecture-Notes
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module MGS.index where
 

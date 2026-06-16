@@ -5,7 +5,7 @@ functors.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module Categories.Displayed.Notation.index where
 

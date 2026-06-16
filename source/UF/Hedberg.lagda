@@ -11,7 +11,7 @@ Part of
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module UF.Hedberg where
 

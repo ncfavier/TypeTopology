@@ -26,7 +26,7 @@ notably doesn't use set quotients.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K --lossy-unification #-}
+{-# OPTIONS --safe --lossy-unification #-}
 
 
 open import Quotient.Type

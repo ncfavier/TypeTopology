@@ -18,7 +18,7 @@ endomap is a proposition, in pure MLTT without HoTT/UF extensions.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module UF.KrausLemma where
 

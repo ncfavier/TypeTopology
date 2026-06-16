@@ -5,7 +5,7 @@ multisets". Notice that this is data, rather then property.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import MLTT.Spartan hiding (_^_)
 open import UF.Univalence

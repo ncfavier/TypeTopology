@@ -2,7 +2,7 @@ Martin Escardo, November-December 2019
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module Fin.Pigeonhole where
 

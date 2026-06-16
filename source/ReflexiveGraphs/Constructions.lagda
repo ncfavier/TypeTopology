@@ -7,7 +7,7 @@ for references to Sterling, Buchholtz, etc.)
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module ReflexiveGraphs.Constructions where
 

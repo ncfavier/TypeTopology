@@ -6,7 +6,7 @@ Definition of apartness relation and basic general facts.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module Apartness.Definition where
 

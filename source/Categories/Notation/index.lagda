@@ -4,7 +4,7 @@ Notation for Category Theory.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module Categories.Notation.index where
 

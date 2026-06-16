@@ -7,7 +7,7 @@ Examples of categories, this includes the following.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module Categories.Examples.index where
 

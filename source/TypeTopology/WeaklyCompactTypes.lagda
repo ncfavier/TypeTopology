@@ -5,7 +5,7 @@ the module CompactTypes for the strong notion.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import MLTT.Spartan
 

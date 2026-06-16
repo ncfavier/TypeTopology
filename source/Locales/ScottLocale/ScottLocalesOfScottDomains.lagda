@@ -12,7 +12,7 @@ satisfies a certain decidability condition).
 
 \begin{code}[hide]
 
-{-# OPTIONS --safe --without-K --lossy-unification #-}
+{-# OPTIONS --safe --lossy-unification #-}
 
 open import MLTT.List hiding ([_])
 open import MLTT.Spartan hiding (𝟚)

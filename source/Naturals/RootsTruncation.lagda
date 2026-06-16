@@ -14,7 +14,7 @@ This file is superseded by the file Naturals.ExitTruncation.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module Naturals.RootsTruncation where
 

@@ -19,7 +19,7 @@ operation on loop spaces.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module AlgebraicStructuresForcingSethood.Semilattices-streamlined where
 

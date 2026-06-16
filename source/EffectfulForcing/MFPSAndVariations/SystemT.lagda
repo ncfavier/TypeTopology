@@ -4,7 +4,7 @@ Gödel's system T and its standard set-theoretical semantics.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module EffectfulForcing.MFPSAndVariations.SystemT where
 

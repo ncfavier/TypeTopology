@@ -5,7 +5,7 @@ which does not have a small basis unless the proposition P can be resized.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K --lossy-unification #-}
+{-# OPTIONS --safe --lossy-unification #-}
 
 open import MLTT.Spartan
 

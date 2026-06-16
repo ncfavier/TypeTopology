@@ -11,7 +11,7 @@ That module is now obsolete and should be removed in favour of this one.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K --lossy-unification #-}
+{-# OPTIONS --safe --lossy-unification #-}
 
 open import Slice.Family
 open import UF.FunExt

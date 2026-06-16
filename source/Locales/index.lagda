@@ -19,7 +19,7 @@ This formalization accompanies Ayberk Tosun's PhD thesis:
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module Locales.index where
 

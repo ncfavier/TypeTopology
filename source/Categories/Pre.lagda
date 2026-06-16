@@ -4,7 +4,7 @@ Definition of precategory.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import Categories.Notation.Wild
 open import UF.Sets

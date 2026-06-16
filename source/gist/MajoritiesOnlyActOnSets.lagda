@@ -4,7 +4,7 @@ Moved from this place to `AlgebraicStructuresForcingSethood` 17th April 2026.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module gist.MajoritiesOnlyActOnSets where
 

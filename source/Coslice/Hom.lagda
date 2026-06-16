@@ -1,7 +1,7 @@
 Jonathan Sterling, 22nd March 2023.
 
 \begin{code}
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module Coslice.Hom where
 

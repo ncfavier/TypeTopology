@@ -4,7 +4,7 @@ In collaboration with Marc Bezem, Thierry Coquand, Peter Dybjer.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module UF.SmallnessProperties where
 

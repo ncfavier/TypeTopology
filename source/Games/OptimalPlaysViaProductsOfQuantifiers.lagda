@@ -7,7 +7,7 @@ quantifiers, rather than the product of selection functions.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K --no-exact-split #-}
+{-# OPTIONS --safe --no-exact-split #-}
 
 open import MLTT.Spartan hiding (J)
 

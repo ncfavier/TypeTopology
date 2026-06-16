@@ -5,7 +5,7 @@ With additions 18th December 2017, and slightly refactored
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import MLTT.Spartan
 

@@ -7,7 +7,7 @@ holds, because collapsible types have split support.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module Various.NonCollapsibleFamily where
 

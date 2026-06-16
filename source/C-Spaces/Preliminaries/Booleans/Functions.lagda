@@ -5,7 +5,7 @@ basic facts about them needed later in the C-space development.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module C-Spaces.Preliminaries.Booleans.Functions where
 

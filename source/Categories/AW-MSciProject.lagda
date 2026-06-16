@@ -6,7 +6,7 @@ https://anna-maths.xyz/assets/papers/disp-categories.pdf
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import Categories.Wild
 open import Categories.Pre

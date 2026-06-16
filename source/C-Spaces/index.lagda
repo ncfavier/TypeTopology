@@ -13,7 +13,7 @@ appear in Agda.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module C-Spaces.index where
 

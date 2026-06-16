@@ -2,7 +2,7 @@ Alternative of _+_:
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module MLTT.AlternativePlus where
 

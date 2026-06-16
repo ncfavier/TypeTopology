@@ -18,7 +18,7 @@ September 2022.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module UF.Classifiers where
 

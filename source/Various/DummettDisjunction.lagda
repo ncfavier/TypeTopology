@@ -10,7 +10,7 @@ motivation coming from univalent type theory is also discussed.)
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module Various.DummettDisjunction where
 

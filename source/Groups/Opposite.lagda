@@ -11,7 +11,7 @@ g ·⟨ G ᵒᵖ ⟩ h = h ·⟨ G ⟩ g
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 
 open import MLTT.Spartan

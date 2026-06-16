@@ -5,7 +5,7 @@ of ordinals.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module Ordinals.Underlying where
 

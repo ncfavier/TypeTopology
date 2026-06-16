@@ -14,7 +14,7 @@ Notice also that the files here also include comments.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module Iterative.index where
 

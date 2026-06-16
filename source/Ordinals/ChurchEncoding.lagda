@@ -83,7 +83,7 @@
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module Ordinals.ChurchEncoding where
 

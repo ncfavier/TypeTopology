@@ -7,7 +7,7 @@ Ackermann function by induction on the ordinal ω².
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module gist.Ackermann where
 

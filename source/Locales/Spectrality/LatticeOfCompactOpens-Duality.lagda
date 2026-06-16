@@ -18,7 +18,7 @@ The type equivalence is given in the proof `spec-dlat-equivalence`.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K --lossy-unification #-}
+{-# OPTIONS --safe --lossy-unification #-}
 
 open import MLTT.List hiding ([_])
 open import MLTT.Spartan hiding (J; rhs)

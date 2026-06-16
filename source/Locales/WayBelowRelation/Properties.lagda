@@ -10,7 +10,7 @@ The module contains properties of the way below relation defined in
 
 \begin{code}[hide]
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import UF.PropTrunc
 open import UF.FunExt

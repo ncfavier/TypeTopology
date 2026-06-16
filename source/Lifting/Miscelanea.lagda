@@ -4,7 +4,7 @@ A few basic lemmas for working with partial elements of a type.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import MLTT.Spartan
 

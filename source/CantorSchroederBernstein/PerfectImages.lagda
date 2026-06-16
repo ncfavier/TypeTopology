@@ -5,7 +5,7 @@ Perfect images
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module CantorSchroederBernstein.PerfectImages where
 

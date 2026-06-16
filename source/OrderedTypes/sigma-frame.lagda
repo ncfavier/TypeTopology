@@ -20,7 +20,7 @@ did with σ-sup-lattices. Perhaps it would be better to define a
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import UF.FunExt
 

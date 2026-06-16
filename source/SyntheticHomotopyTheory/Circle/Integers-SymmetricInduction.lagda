@@ -10,7 +10,7 @@ UniMath" by Bezem, Buchholtz, Grayson and Shulman
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import Naturals.UniversalProperty
 

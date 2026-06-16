@@ -4,7 +4,7 @@ General terminology and notation.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module Notation.General where
 
@@ -20,9 +20,6 @@ The notation `Type 𝓤` should be avoided in favour of `𝓤 ̇`, but some
 module do use it.
 
 \begin{code}
-
-Type  = Set
-Type₁ = Set₁
 
 fiber : {X : 𝓤 ̇ } {Y : 𝓥 ̇ } → (X → Y) → Y → 𝓤 ⊔ 𝓥 ̇
 fiber f y = Σ x ꞉ domain f , f x ＝ y

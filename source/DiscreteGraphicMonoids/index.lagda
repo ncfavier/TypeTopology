@@ -20,7 +20,7 @@ We thank Jonas Frey for giving us this reference:
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module DiscreteGraphicMonoids.index where
 

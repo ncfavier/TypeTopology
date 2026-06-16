@@ -2,7 +2,7 @@ Martin Escardo 2011, 2017, 2018, 2020.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module TypeTopology.ExtensionTotallySeparated where
 

@@ -2,7 +2,7 @@ Jon Sterling, started 18th Dec 2022
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import UF.FunExt
 

@@ -7,7 +7,7 @@ https://github.com/martinescardo/HoTTEST-Summer-School/blob/main/HoTT/hott-intro
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import UF.FunExt
 

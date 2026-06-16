@@ -4,7 +4,7 @@ The type Ordinals of ordinals in a universe 𝓤.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import MLTT.Spartan
 open import Ordinals.Notions

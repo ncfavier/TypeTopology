@@ -5,7 +5,7 @@ point of view.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module deprecated.Categories.index where
 

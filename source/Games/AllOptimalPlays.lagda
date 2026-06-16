@@ -6,7 +6,7 @@ selection functions.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import MLTT.Spartan hiding (𝓤 ; J)
 open import UF.FunExt

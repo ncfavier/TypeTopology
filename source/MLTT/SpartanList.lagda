@@ -5,7 +5,7 @@ Vectors with a different type for each entry (vec), usual vectors
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module MLTT.SpartanList where
 

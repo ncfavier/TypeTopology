@@ -8,7 +8,7 @@ generalization.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module UF.Classifiers-Old where
 

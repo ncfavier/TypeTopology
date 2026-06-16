@@ -6,7 +6,7 @@ a continuous dcpo without any compact elements. Hence, it cannot be algebraic.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import MLTT.Spartan
 open import UF.FunExt

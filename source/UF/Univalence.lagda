@@ -6,7 +6,7 @@ universe. Univalence, when used, is taken as an explicit hypothesis.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module UF.Univalence where
 

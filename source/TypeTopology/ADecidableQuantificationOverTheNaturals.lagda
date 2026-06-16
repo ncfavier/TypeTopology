@@ -15,7 +15,7 @@ The theorem says that, for any p : ℕ∞ → 𝟚, the proposition
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 open import MLTT.Spartan
 open import UF.FunExt

@@ -6,7 +6,7 @@ standard interpretation ⟦ t ⟧ of t (defined in the file System T).
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 module EffectfulForcing.Internal.index where
 

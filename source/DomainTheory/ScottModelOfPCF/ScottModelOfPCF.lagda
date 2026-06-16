@@ -22,7 +22,7 @@ https://github.com/BrendanHart/Investigating-Properties-of-PCF/blob/master/Inves
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K --lossy-unification #-}
+{-# OPTIONS --safe --lossy-unification #-}
 
 open import MLTT.Spartan
 open import UF.PropTrunc

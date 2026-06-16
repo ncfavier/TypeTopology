@@ -5,7 +5,7 @@ free. This result seems to be new.
 
 \begin{code}
 
-{-# OPTIONS --safe --without-K #-}
+{-# OPTIONS --safe #-}
 
 \end{code}
 
