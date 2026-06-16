@@ -860,6 +860,7 @@ module _ (fe  : Fun-Ext) where
                × (l x ⊕ r y ＝ m (x ⊕ y))
  mid-is-hom-l' x y = u , v , w , t
   where
+   α : ∀ y → _
    α = λ y → l x ⊕ y             ＝⟨refl⟩
              pr₁ (mid (l x)) y   ＝⟨ happly (ap pr₁ (mid-is-hom-l x)) y ⟩
              pr₁ (𝑙𝑒𝑓𝑡 (mid x)) y  ＝⟨refl⟩
@@ -888,6 +889,7 @@ module _ (fe  : Fun-Ext) where
                × (r x ⊕ r y ＝ r (x ⊕ y))
  mid-is-hom-r' x y = u , v , w , t
   where
+   α : ∀ y → _
    α = λ y → r x ⊕ y              ＝⟨refl⟩
              pr₁ (mid (r x)) y    ＝⟨ happly (ap pr₁ (mid-is-hom-r x)) y ⟩
              pr₁ (𝑟𝑖𝑔ℎ𝑡 (mid x)) y ＝⟨refl⟩
